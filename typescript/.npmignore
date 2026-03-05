@@ -1,0 +1,6 @@
+src/
+examples/
+tsconfig.json
+node_modules/
+*.ts
+!*.d.ts

@@ -1,0 +1,55 @@
+{
+  "name": "@ai-agentree/sdk",
+  "version": "0.1.0",
+  "description": "AI Agentree TypeScript SDK — AI Agent Decision Tracing",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0",
+    "typescript": "^5.0"
+  },
+  "keywords": [
+    "ai-agentree",
+    "aiagentree",
+    "argumentree",
+    "decision-tracing",
+    "ai-agent",
+    "sdk",
+    "governance",
+    "audit"
+  ],
+  "author": "AI Agentree Team <sdk@ai-agentree.com>",
+  "license": "MIT",
+  "homepage": "https://ai-agentree.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argumentree/ai-agentree.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/argumentree/ai-agentree/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
